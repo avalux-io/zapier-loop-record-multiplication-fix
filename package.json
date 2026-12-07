@@ -1,0 +1,15 @@
+{
+  "name": "zapier-loop-record-multiplication-fix",
+  "version": "1.0.0",
+  "description": "Dedupe gateway for Zapier Zaps that explode one event into duplicate CRM records under batch replay.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "better-sqlite3": "^11.3.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  }
+}
